@@ -6,7 +6,7 @@ const PASSWORD = 'butthole'
 const GITHUB_TOKEN = import.meta.env.VITE_GITHUB_TOKEN
 const CLOUDINARY_CLOUD_NAME = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME
 const CLOUDINARY_UPLOAD_PRESET = 'tldraw_assets'
-const REPO = 'mylesisbadatcoding/my1es.com2'
+const REPO = 'mylesisbadatcoding/my1es.com'
 const FILE_PATH = 'public/canvas.json'
 
 async function uploadImageToCloudinary(file) {
